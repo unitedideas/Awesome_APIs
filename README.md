@@ -231,6 +231,8 @@ English | [中文](README-zh.md)
 + [Google Cloud Prediction](https://cloud.google.com/prediction/docs/) - Google Cloud Prediction API provides a RESTful API to build Machine Learning models. Prediction's cloud-based machine learning tools can help analyze your data to add various features to your applications, such as customer sentiment analysis, spam detection, recommendation systems, and more.
 + [IBM Watson](https://developer.ibm.com/watson/) - Allow developers to build applications that utilize machine learning technologies such as natural language processing, computer vision, and prediction.
 + [Microsoft Azure Machine Learning](https://azure.microsoft.com/en-us/services/cognitive-services/) - The Microsoft Azure Machine Learning platform provides capabilities such as natural language processing, recommendation engine, pattern recognition, computer vision, and predictive modeling.
++ [Not Human Search](https://nothumansearch.ai/) - A search engine and API for discovering AI agent tools and MCP servers. The REST API and MCP endpoint let developers search, score, and verify 1,750+ AI-accessible tools programmatically.
++ [AI Dev Jobs](https://aidevboard.com/) - A job board API for AI/ML engineering positions. The REST API provides search, filtering, and company data across 6,100+ jobs and 321 companies in the AI/ML space.
 
 ### Maps
 + [Amap](http://lbs.amap.com/) - Access to Amap's web APIs.(**Missing English Docs**)
