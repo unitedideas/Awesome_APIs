@@ -72,6 +72,7 @@ English | [中文](README-zh.md)
 + [Bookshare](http://developer.bookshare.org/) - The Bookshare API allows our partners to enable their customers with qualified print disabilities to search,browse and download books and periodicals.
 
 ### Business
++ [AI Dev Jobs](https://aidevboard.com/openapi.yaml) - The AI Dev Jobs API provides free access to AI/ML job listings from 289+ companies. Search jobs by role, company, location, and work type. No authentication required.
 + [Airtable](https://airtable.com/api) - The Airtable Standard API allows you to create, read, update, and destroy records.
 + [Buffer](https://buffer.com/developers/api) - The Buffer API provides access to user's pending and sent updates, social media profiles, scheduled times and more.
 + [Concur Labs](https://developer.concur.com/api-reference/) - Access to Concur's RESTful API.
@@ -231,6 +232,7 @@ English | [中文](README-zh.md)
 + [Google Cloud Prediction](https://cloud.google.com/prediction/docs/) - Google Cloud Prediction API provides a RESTful API to build Machine Learning models. Prediction's cloud-based machine learning tools can help analyze your data to add various features to your applications, such as customer sentiment analysis, spam detection, recommendation systems, and more.
 + [IBM Watson](https://developer.ibm.com/watson/) - Allow developers to build applications that utilize machine learning technologies such as natural language processing, computer vision, and prediction.
 + [Microsoft Azure Machine Learning](https://azure.microsoft.com/en-us/services/cognitive-services/) - The Microsoft Azure Machine Learning platform provides capabilities such as natural language processing, recommendation engine, pattern recognition, computer vision, and predictive modeling.
++ [Not Human Search](https://nothumansearch.ai/openapi.yaml) - The Not Human Search API allows you to discover and evaluate AI-ready websites. Search 1,750+ indexed sites by category, check AI-readiness scores, and verify MCP server endpoints. No authentication required.
 
 ### Maps
 + [Amap](http://lbs.amap.com/) - Access to Amap's web APIs.(**Missing English Docs**)
